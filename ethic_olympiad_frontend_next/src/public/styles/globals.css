@@ -1,0 +1,282 @@
+@import url("https://fonts.googleapis.com/css2?family=Edu+TAS+Beginner:wght@400;500;600;700&family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Spline+Sans:wght@300;400;500;600;700&display=swap");
+
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+body {
+  font-family: "Spline Sans", sans-serif;
+  color: #262726;
+  font-size: 16px;
+  font-weight: 400;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 500;
+}
+h1 {
+  font-size: 32px;
+}
+p {
+  font-size: 20px;
+}
+span {
+  font-size: 16px;
+}
+.header .menu li {
+  height: fit-content;
+}
+.header .menu a {
+  padding: 4px 8px;
+  font-size: 20px;
+  font-weight: 500;
+}
+.header .menu a.active {
+  border-bottom: 4px solid #262726;
+}
+button {
+  font-size: 16px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  height: fit-content;
+}
+button:disabled {
+  cursor: not-allowed;
+}
+.red {
+  background-color: #ff5a5f66;
+}
+.red:hover {
+  background-color: #ff5a5fcc;
+}
+.blue {
+  background-color: #7ebdc266;
+}
+.blue.dark {
+  background-color: #7ebdc2cc;
+}
+.blue:hover {
+  background-color: #7ebdc2cc;
+}
+.green {
+  background-color: #56c18c66;
+}
+.green:hover {
+  background-color: #56c18ccc;
+}
+.orange {
+  background-color: #fa832166;
+}
+.orange:hover {
+  background-color: #fa8321cc;
+}
+.grey {
+  background-color: #706c5766;
+}
+.grey:hover {
+  background-color: #706c57cc;
+}
+.grey-flat {
+  background-color: #706c614d;
+}
+
+.grid-autofit {
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+}
+
+/* width */
+.scroll-custom::-webkit-scrollbar {
+  width: 8px;
+}
+
+/* Track */
+.scroll-custom::-webkit-scrollbar-track {
+  background: none;
+  border-radius: 5px;
+}
+
+/* Handle */
+.scroll-custom::-webkit-scrollbar-thumb {
+  background: #86847b;
+  border-radius: 5px;
+}
+
+/* Handle on hover */
+.scroll-custom::-webkit-scrollbar-thumb:hover {
+  background: none;
+}
+
+.coin {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 100%;
+  background-color: gold;
+  font-size: 2rem;
+}
+
+.coin-inner {
+  display: grid;
+  place-items: center;
+  width: 7.5rem;
+  height: 7.5rem;
+  border-radius: 100%;
+  background-color: #c1c1c1;
+  color: #000;
+}
+.coin.flipping {
+  animation: flip 0.25s linear infinite;
+  -webkit-animation-name: webflip;
+  -webkit-animation-duration: 0.25s;
+  -webkit-animation-timing-function: linear;
+  -webkit-animation-fill-mode: infinite;
+}
+.rise {
+  animation: rise 2s ease;
+}
+
+@keyframes rise {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-150%);
+  }
+
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes flip {
+  0% {
+    transform: rotateX(0);
+  }
+
+  to {
+    transform: rotateX(360deg);
+  }
+}
+@keyframes webflip {
+  0% {
+    transform: rotateX(0);
+  }
+
+  to {
+    transform: rotateX(360deg);
+  }
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  margin-right: 0;
+  margin-left: auto;
+  width: 100%;
+  height: 4px;
+  background: #000;
+  border-radius: 5px;
+  background-size: 70% 100%;
+  background-repeat: no-repeat;
+}
+
+/* Input Thumb */
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: rgb(126, 189, 194);
+  cursor: ew-resize;
+  box-shadow: 0 0 2px 0 #555;
+  transition: background 0.3s ease-in-out;
+}
+
+input[type="range"]::-moz-range-thumb {
+  -webkit-appearance: none;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: rgb(126, 189, 194);
+  cursor: ew-resize;
+  box-shadow: 0 0 2px 0 #555;
+  transition: background 0.3s ease-in-out;
+}
+
+input[type="range"]::-ms-thumb {
+  -webkit-appearance: none;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: rgb(126, 189, 194);
+  cursor: ew-resize;
+  box-shadow: 0 0 2px 0 #555;
+  transition: background 0.3s ease-in-out;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  background: rgb(126, 189, 194);
+}
+
+input[type="range"]::-moz-range-thumb:hover {
+  background: rgb(126, 189, 194);
+}
+
+input[type="range"]::-ms-thumb:hover {
+  background: rgb(126, 189, 194);
+}
+
+/* Input Track */
+input[type="range"]::-webkit-slider-runnable-track {
+  -webkit-appearance: none;
+  box-shadow: none;
+  border: none;
+  background: transparent;
+}
+
+input[type="range"]::-moz-range-track {
+  -webkit-appearance: none;
+  box-shadow: none;
+  border: none;
+  background: transparent;
+}
+
+input[type="range"]::-ms-track {
+  -webkit-appearance: none;
+  box-shadow: none;
+  border: none;
+  background: transparent;
+}
+
+.hovermenu {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 4px);
+  z-index: 10;
+  width: 30vw;
+  padding: 1rem 1rem 2rem;
+  display: grid;
+  gap: 1rem;
+  border-radius: 0.5rem;
+}
+
+element.style {
+}
+
+.dialog {
+  position: absolute;
+  top: 0;
+  left: 0;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: grid;
+  place-items: center;
+  width: 100vw;
+  height: 100%;
+}

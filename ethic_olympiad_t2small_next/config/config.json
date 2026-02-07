@@ -1,0 +1,29 @@
+{
+  "development": {
+      "host": "54.253.153.230",
+      "username": "root",
+      "password": "password",
+      "port": 3306,
+      "database": "database",
+      "dialect": "mysql",
+      "timezone": "+00:00"
+  },
+  "test": {
+    "host": "127.0.0.1",
+    "username": "root",
+    "password": "password",
+    "port": 3306,
+    "database": "database",
+    "dialect": "mysql",
+    "timezone": "+00:00"
+  },
+  "production": {
+    "host": "54.253.153.230",
+    "username": "root",
+    "password": "password",
+    "port": 3306,
+    "database": "database",
+    "dialect": "mysql",
+    "timezone": "+00:00"
+  }
+}
